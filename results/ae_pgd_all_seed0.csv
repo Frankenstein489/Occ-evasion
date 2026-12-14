@@ -1,0 +1,6 @@
+model,attack,eps,recall,fpr,auroc
+autoencoder,PGD,0.0,0.44784,0.01,0.9241605749999999
+autoencoder,PGD,0.25,0.42132,0.01,0.8113227740000002
+autoencoder,PGD,0.5,0.39396,0.01,0.782152027
+autoencoder,PGD,1.0,0.29814,0.01,0.850263017
+autoencoder,PGD,2.0,0.16212,0.01,0.886637

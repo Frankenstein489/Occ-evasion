@@ -1,0 +1,2 @@
+model,attack,eps,recall,fpr,auroc
+iforest,none,0.0,0.02935,0.0115,0.75572865

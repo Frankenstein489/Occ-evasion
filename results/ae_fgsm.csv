@@ -1,0 +1,6 @@
+model,attack,eps,recall,fpr,auroc
+autoencoder,FGSM,0.0,0.44784,0.01,0.9241605749999999
+autoencoder,FGSM,0.1,0.44566,0.01,0.920796578
+autoencoder,FGSM,0.5,0.39732,0.01,0.981318824
+autoencoder,FGSM,1.0,0.98484,0.01,0.995103671
+autoencoder,FGSM,2.0,1.0,0.01,0.99916506
